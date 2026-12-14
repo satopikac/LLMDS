@@ -1,0 +1,48 @@
+{
+ "model": "/workspace/LLMDS/results/llm/paired/ckpt/1.5B/short_s0",
+ "gsm8k_test": {
+  "n": 1319,
+  "acc": 0.7217589082638363,
+  "avg_tokens": 317.81956027293404,
+  "truncated": 0.01061410159211524,
+  "process_valid": 0.9787717968157695,
+  "avg_n_eq": 2.5253980288097044,
+  "avg_wait": 0.000758150113722517,
+  "sys_adopt": 0.002664890073284477,
+  "acc_given_valid": 0.7313019390581718
+ },
+ "svamp": {
+  "n": 1000,
+  "acc": 0.82,
+  "avg_tokens": 238.03,
+  "truncated": 0.018,
+  "process_valid": 0.983,
+  "avg_n_eq": 1.619,
+  "avg_wait": 0.002,
+  "sys_adopt": 0.022598870056497175,
+  "acc_given_valid": 0.8314606741573034
+ },
+ "math500": {
+  "n": 500,
+  "acc": 0.52,
+  "avg_tokens": 712.462,
+  "truncated": 0.112,
+  "process_valid": 0.938,
+  "avg_n_eq": 1.56,
+  "avg_wait": 0.004,
+  "sys_adopt": 0.0037313432835820895,
+  "acc_given_valid": 0.57
+ },
+ "recovery": {
+  "clean": {
+   "n": 873,
+   "acc": 0.8625429553264605,
+   "wait_after": 0.0
+  },
+  "error": {
+   "n": 873,
+   "acc": 0.048109965635738834,
+   "wait_after": 0.0
+  }
+ }
+}

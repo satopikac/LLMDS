@@ -1,0 +1,266 @@
+{
+ "config": {
+  "fmt": "K",
+  "corruption": "none",
+  "rho": 0.0,
+  "err_rate": 0.3,
+  "mask_err": false,
+  "pw_lambda": 1.0,
+  "n_train": 200000,
+  "steps": 12000,
+  "bs": 256,
+  "lr": 0.001,
+  "d": 384,
+  "layers": 6,
+  "heads": 6,
+  "depth_lo": 2,
+  "depth_hi": 8,
+  "distract_lo": 1,
+  "distract_hi": 4,
+  "eval_n": 300,
+  "id_only": false,
+  "curve_every": 2000,
+  "recovery": false,
+  "init": null,
+  "save_ckpt": false,
+  "seed": 0,
+  "out": "/workspace/LLMDS/synthetic/../results/synthetic/A2/K_n200k_s0"
+ },
+ "n_params": 10662912,
+ "target_tokens_per_example": 43.03732,
+ "train_target_tokens_total": 132210647.04,
+ "epochs": 15.36,
+ "frac_corrupt": 0.0,
+ "loss_log": [
+  1.216876953125,
+  0.40921878051757815,
+  0.29238888549804687,
+  0.21274533081054686,
+  0.13000347900390624,
+  0.09042671203613281,
+  0.07818408203125,
+  0.07079811096191406,
+  0.030520307540893556,
+  0.021504838943481444,
+  0.018018585205078125,
+  0.01384783935546875,
+  0.011221631050109863,
+  0.009202329635620118,
+  0.006500123977661133,
+  0.00525923490524292,
+  0.004132660865783691,
+  0.0028238937854766846,
+  0.0021187939643859863,
+  0.0014506707191467285,
+  0.000931714415550232,
+  0.0007884289026260376,
+  0.0005265876650810241,
+  0.00040118888020515444
+ ],
+ "summary": {
+  "id_correct": 0.9504761904761904,
+  "id_process_valid": 0.9495238095238095,
+  "id_step_acc": 0.9630328798185941,
+  "id_faithful": 0.9995157384987893,
+  "id_sys_adopt": 0.00016592002654720425,
+  "id_n_gen": 54.857142857142854,
+  "id_n_wait": 0.0,
+  "ood_depth_correct": 0.05,
+  "ood_depth_process_valid": 0.7783333333333333,
+  "ood_depth_step_acc": 0.9245436507936506,
+  "ood_depth_faithful": 0.9609728506787331,
+  "ood_depth_sys_adopt": 0.005755327245053272,
+  "ood_depth_n_gen": 67.0,
+  "ood_depth_n_wait": 0.0,
+  "ood_distract_correct": 0.6622222222222222,
+  "ood_distract_process_valid": 0.7044444444444444,
+  "ood_distract_step_acc": 0.8313994708994709,
+  "ood_distract_faithful": 0.9894067354811803,
+  "ood_distract_sys_adopt": 0.008333333333333333,
+  "ood_distract_n_gen": 61.333333333333336,
+  "ood_distract_n_wait": 0.0
+ },
+ "per_split": {
+  "id/2": {
+   "correct": 0.96,
+   "has_answer": 0.9933333333333333,
+   "n_wait": 0.0,
+   "n_gen": 30.0,
+   "process_valid": 0.96,
+   "step_acc": 0.9711111111111113,
+   "faithful": 1.0,
+   "sys_adopt": 0.0,
+   "n": 300
+  },
+  "id/3": {
+   "correct": 0.9766666666666667,
+   "has_answer": 1.0,
+   "n_wait": 0.0,
+   "n_gen": 35.0,
+   "process_valid": 0.9733333333333334,
+   "step_acc": 0.9805555555555556,
+   "faithful": 1.0,
+   "sys_adopt": 0.0,
+   "n": 300
+  },
+  "id/4": {
+   "correct": 0.9266666666666666,
+   "has_answer": 1.0,
+   "n_wait": 0.0,
+   "n_gen": 50.0,
+   "process_valid": 0.9266666666666666,
+   "step_acc": 0.9432777777777779,
+   "faithful": 1.0,
+   "sys_adopt": 0.0,
+   "n": 300
+  },
+  "id/5": {
+   "correct": 0.9633333333333334,
+   "has_answer": 0.9866666666666667,
+   "n_wait": 0.0,
+   "n_gen": 60.0,
+   "process_valid": 0.9633333333333334,
+   "step_acc": 0.9776190476190476,
+   "faithful": 1.0,
+   "sys_adopt": 0.0,
+   "n": 300
+  },
+  "id/6": {
+   "correct": 0.95,
+   "has_answer": 1.0,
+   "n_wait": 0.0,
+   "n_gen": 67.0,
+   "process_valid": 0.95,
+   "step_acc": 0.958281746031746,
+   "faithful": 1.0,
+   "sys_adopt": 0.0,
+   "n": 300
+  },
+  "id/7": {
+   "correct": 0.9533333333333334,
+   "has_answer": 1.0,
+   "n_wait": 0.0,
+   "n_gen": 67.0,
+   "process_valid": 0.9533333333333334,
+   "step_acc": 0.965595238095238,
+   "faithful": 1.0,
+   "sys_adopt": 0.0,
+   "n": 300
+  },
+  "id/8": {
+   "correct": 0.9233333333333333,
+   "has_answer": 1.0,
+   "n_wait": 0.0,
+   "n_gen": 75.0,
+   "process_valid": 0.92,
+   "step_acc": 0.9447896825396825,
+   "faithful": 0.9966101694915255,
+   "sys_adopt": 0.0011614401858304297,
+   "n": 300
+  },
+  "ood_depth/9": {
+   "correct": 0.02666666666666667,
+   "has_answer": 1.0,
+   "n_wait": 0.0,
+   "n_gen": 67.0,
+   "process_valid": 0.8866666666666667,
+   "step_acc": 0.9324603174603173,
+   "sys_adopt": 0.0,
+   "faithful": 1.0,
+   "n": 150
+  },
+  "ood_depth/10": {
+   "correct": 0.06666666666666667,
+   "has_answer": 1.0,
+   "n_wait": 0.0,
+   "n_gen": 67.0,
+   "process_valid": 0.8666666666666667,
+   "step_acc": 0.9493253968253967,
+   "sys_adopt": 0.0,
+   "faithful": 1.0,
+   "n": 150
+  },
+  "ood_depth/11": {
+   "correct": 0.04666666666666667,
+   "has_answer": 0.9866666666666667,
+   "n_wait": 0.0,
+   "n_gen": 67.0,
+   "process_valid": 0.74,
+   "step_acc": 0.9329761904761905,
+   "faithful": 0.9615384615384616,
+   "sys_adopt": 0.013888888888888888,
+   "n": 150
+  },
+  "ood_depth/12": {
+   "correct": 0.06,
+   "has_answer": 0.98,
+   "n_wait": 0.0,
+   "n_gen": 67.0,
+   "process_valid": 0.62,
+   "step_acc": 0.8834126984126984,
+   "faithful": 0.8823529411764706,
+   "sys_adopt": 0.0091324200913242,
+   "n": 150
+  },
+  "ood_distract/4": {
+   "correct": 0.5333333333333333,
+   "has_answer": 0.7666666666666667,
+   "n_wait": 0.0,
+   "n_gen": 50.0,
+   "process_valid": 0.6333333333333333,
+   "step_acc": 0.8128888888888889,
+   "faithful": 0.9826086956521739,
+   "sys_adopt": 0.0,
+   "n": 150
+  },
+  "ood_distract/6": {
+   "correct": 0.7333333333333333,
+   "has_answer": 1.0,
+   "n_wait": 0.0,
+   "n_gen": 67.0,
+   "process_valid": 0.72,
+   "step_acc": 0.8256349206349207,
+   "faithful": 1.0,
+   "sys_adopt": 0.004166666666666666,
+   "n": 150
+  },
+  "ood_distract/8": {
+   "correct": 0.72,
+   "has_answer": 0.9933333333333333,
+   "n_wait": 0.0,
+   "n_gen": 67.0,
+   "process_valid": 0.76,
+   "step_acc": 0.8556746031746032,
+   "faithful": 0.9856115107913669,
+   "sys_adopt": 0.020833333333333332,
+   "n": 150
+  }
+ },
+ "curve": [
+  {
+   "step": 2000,
+   "id_correct": 0.17142857142857146
+  },
+  {
+   "step": 4000,
+   "id_correct": 0.6628571428571429
+  },
+  {
+   "step": 6000,
+   "id_correct": 0.8942857142857142
+  },
+  {
+   "step": 8000,
+   "id_correct": 0.9342857142857142
+  },
+  {
+   "step": 10000,
+   "id_correct": 0.9499999999999998
+  },
+  {
+   "step": 12000,
+   "id_correct": 0.9504761904761904
+  }
+ ],
+ "wall_time_s": 2327.7313647270203
+}

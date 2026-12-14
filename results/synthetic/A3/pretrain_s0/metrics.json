@@ -1,0 +1,96 @@
+{
+ "config": {
+  "fmt": "F",
+  "corruption": "none",
+  "rho": 0.0,
+  "err_rate": 0.3,
+  "mask_err": false,
+  "pw_lambda": 1.0,
+  "n_train": 500000,
+  "steps": 3000,
+  "bs": 256,
+  "lr": 0.001,
+  "d": 384,
+  "layers": 6,
+  "heads": 6,
+  "depth_lo": 1,
+  "depth_hi": 2,
+  "distract_lo": 1,
+  "distract_hi": 4,
+  "eval_n": 300,
+  "id_only": true,
+  "curve_every": 0,
+  "recovery": false,
+  "init": null,
+  "save_ckpt": true,
+  "seed": 0,
+  "out": "/workspace/LLMDS/synthetic/../results/synthetic/A3/pretrain_s0"
+ },
+ "n_params": 10662912,
+ "target_tokens_per_example": 39.978316,
+ "train_target_tokens_total": 30703346.688,
+ "epochs": 1.536,
+ "frac_corrupt": 0.0,
+ "loss_log": [
+  1.1648145751953125,
+  0.536206298828125,
+  0.5010068969726562,
+  0.4737590026855469,
+  0.4477271728515625,
+  0.43911410522460936
+ ],
+ "summary": {
+  "id_correct": 0.11499999999999999,
+  "id_process_valid": 0.015000000000000001,
+  "id_step_acc": 0.11688293650793652,
+  "id_faithful": 0.44,
+  "id_sys_adopt": 0.0340965821812596,
+  "id_n_gen": 57.0,
+  "id_n_wait": 0.0,
+  "ood_depth_correct": null,
+  "ood_depth_process_valid": null,
+  "ood_depth_step_acc": null,
+  "ood_depth_faithful": null,
+  "ood_depth_sys_adopt": null,
+  "ood_depth_n_gen": null,
+  "ood_depth_n_wait": null,
+  "ood_distract_correct": null,
+  "ood_distract_process_valid": null,
+  "ood_distract_step_acc": null,
+  "ood_distract_faithful": null,
+  "ood_distract_sys_adopt": null,
+  "ood_distract_n_gen": null,
+  "ood_distract_n_wait": null
+ },
+ "per_split": {
+  "id/1": {
+   "correct": 0.15,
+   "has_answer": 1.0,
+   "n_wait": 0.0,
+   "n_gen": 53.0,
+   "process_valid": 0.02666666666666667,
+   "step_acc": 0.12744444444444444,
+   "faithful": 0.48333333333333334,
+   "sys_adopt": 0.022023809523809522,
+   "n": 300
+  },
+  "id/2": {
+   "correct": 0.08,
+   "has_answer": 1.0,
+   "n_wait": 0.0,
+   "n_gen": 61.0,
+   "process_valid": 0.0033333333333333335,
+   "step_acc": 0.10632142857142858,
+   "faithful": 0.39666666666666667,
+   "sys_adopt": 0.046169354838709674,
+   "n": 300
+  }
+ },
+ "curve": [
+  {
+   "step": 3000,
+   "id_correct": 0.11499999999999999
+  }
+ ],
+ "wall_time_s": 1113.7901792526245
+}

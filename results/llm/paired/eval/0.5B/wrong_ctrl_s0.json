@@ -1,0 +1,48 @@
+{
+ "model": "/workspace/LLMDS/results/llm/paired/ckpt/0.5B/wrong_ctrl_s0",
+ "gsm8k_test": {
+  "n": 1319,
+  "acc": 0.4275966641394996,
+  "avg_tokens": 375.275966641395,
+  "truncated": 0.03335860500379075,
+  "process_valid": 0.9484457922668689,
+  "avg_n_eq": 2.670204700530705,
+  "avg_wait": 0.0,
+  "sys_adopt": 0.01602136181575434,
+  "acc_given_valid": 0.4409282700421941
+ },
+ "svamp": {
+  "n": 1000,
+  "acc": 0.574,
+  "avg_tokens": 288.437,
+  "truncated": 0.026,
+  "process_valid": 0.966,
+  "avg_n_eq": 1.416,
+  "avg_wait": 0.0,
+  "sys_adopt": 0.004975124378109453,
+  "acc_given_valid": 0.604261796042618
+ },
+ "math500": {
+  "n": 500,
+  "acc": 0.278,
+  "avg_tokens": 802.074,
+  "truncated": 0.162,
+  "process_valid": 0.92,
+  "avg_n_eq": 2.548,
+  "avg_wait": 0.0,
+  "sys_adopt": 0.006269592476489028,
+  "acc_given_valid": 0.3488372093023256
+ },
+ "recovery": {
+  "clean": {
+   "n": 873,
+   "acc": 0.6575028636884307,
+   "wait_after": 0.0
+  },
+  "error": {
+   "n": 873,
+   "acc": 0.035509736540664374,
+   "wait_after": 0.0
+  }
+ }
+}

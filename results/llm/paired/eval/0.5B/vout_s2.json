@@ -1,0 +1,48 @@
+{
+ "model": "/workspace/LLMDS/results/llm/paired/ckpt/0.5B/vout_s2",
+ "gsm8k_test": {
+  "n": 1319,
+  "acc": 0.4632297194844579,
+  "avg_tokens": 331.6997725549659,
+  "truncated": 0.019711902956785442,
+  "process_valid": 0.9446550416982562,
+  "avg_n_eq": 2.4692949203942383,
+  "avg_wait": 0.04094010614101592,
+  "sys_adopt": 0.0027378507871321013,
+  "acc_given_valid": 0.4985044865403789
+ },
+ "svamp": {
+  "n": 1000,
+  "acc": 0.559,
+  "avg_tokens": 243.119,
+  "truncated": 0.023,
+  "process_valid": 0.96,
+  "avg_n_eq": 1.932,
+  "avg_wait": 0.025,
+  "sys_adopt": 0.007712082262210797,
+  "acc_given_valid": 0.6102564102564103
+ },
+ "math500": {
+  "n": 500,
+  "acc": 0.278,
+  "avg_tokens": 787.278,
+  "truncated": 0.16,
+  "process_valid": 0.9,
+  "avg_n_eq": 1.992,
+  "avg_wait": 0.0,
+  "sys_adopt": 0.0,
+  "acc_given_valid": 0.4
+ },
+ "recovery": {
+  "clean": {
+   "n": 873,
+   "acc": 0.6941580756013745,
+   "wait_after": 0.0
+  },
+  "error": {
+   "n": 873,
+   "acc": 0.029782359679266894,
+   "wait_after": 0.0
+  }
+ }
+}

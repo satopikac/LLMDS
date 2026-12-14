@@ -1,0 +1,202 @@
+{
+ "config": {
+  "fmt": "K",
+  "corruption": "none",
+  "rho": 0.0,
+  "err_rate": 0.3,
+  "mask_err": false,
+  "pw_lambda": 1.0,
+  "n_train": 30000,
+  "steps": 6000,
+  "bs": 256,
+  "lr": 0.001,
+  "d": 384,
+  "layers": 6,
+  "heads": 6,
+  "depth_lo": 2,
+  "depth_hi": 8,
+  "distract_lo": 1,
+  "distract_hi": 4,
+  "eval_depths": "2,3,4,5,6,7,8,9,10,11,12",
+  "eval_n": 200,
+  "curve_every": 1500,
+  "recovery": true,
+  "init": null,
+  "save_ckpt": false,
+  "seed": 0,
+  "out": "../results/pilot/K"
+ },
+ "n_params": 10662912,
+ "target_tokens_per_example": 43.011466666666664,
+ "train_target_tokens_total": 66065612.8,
+ "frac_corrupt": 0.0,
+ "final_loss": 0.00026858256453124343,
+ "summary": {
+  "id_correct": 0.06999999999999999,
+  "id_process_valid": 0.027142857142857142,
+  "id_step_acc": 0.131359693877551,
+  "id_faithful": 0.9977903943532301,
+  "id_sys_adopt": 0.04923799265048135,
+  "id_n_gen": 56.857142857142854,
+  "id_n_wait": 0.0,
+  "ood_correct": 0.04750000000000001,
+  "ood_process_valid": 0.0,
+  "ood_step_acc": 0.09394785422910422,
+  "ood_faithful": 0.9017172961138478,
+  "ood_sys_adopt": 0.04201869105777511,
+  "ood_n_gen": 106.75,
+  "ood_n_wait": 0.0
+ },
+ "per_depth": {
+  "2": {
+   "correct": 0.14,
+   "has_answer": 0.95,
+   "n_wait": 0.0,
+   "n_gen": 30.0,
+   "process_valid": 0.11,
+   "step_acc": 0.19,
+   "faithful": 1.0,
+   "sys_adopt": 0.0514018691588785,
+   "n": 200
+  },
+  "3": {
+   "correct": 0.1,
+   "has_answer": 0.965,
+   "n_wait": 0.0,
+   "n_gen": 40.0,
+   "process_valid": 0.07,
+   "step_acc": 0.17266666666666666,
+   "faithful": 1.0,
+   "sys_adopt": 0.040767386091127095,
+   "n": 200
+  },
+  "4": {
+   "correct": 0.055,
+   "has_answer": 0.985,
+   "n_wait": 0.0,
+   "n_gen": 50.0,
+   "process_valid": 0.0,
+   "step_acc": 0.14925,
+   "faithful": 0.9948979591836735,
+   "sys_adopt": 0.05538617886178862,
+   "n": 200
+  },
+  "5": {
+   "correct": 0.055,
+   "has_answer": 0.98,
+   "n_wait": 0.0,
+   "n_gen": 60.0,
+   "process_valid": 0.01,
+   "step_acc": 0.12364285714285714,
+   "faithful": 0.9948979591836735,
+   "sys_adopt": 0.06818181818181818,
+   "n": 200
+  },
+  "6": {
+   "correct": 0.04,
+   "has_answer": 0.99,
+   "n_wait": 0.0,
+   "n_gen": 70.0,
+   "process_valid": 0.0,
+   "step_acc": 0.10113690476190473,
+   "faithful": 1.0,
+   "sys_adopt": 0.036252354048964215,
+   "n": 200
+  },
+  "7": {
+   "correct": 0.06,
+   "has_answer": 0.995,
+   "n_wait": 0.0,
+   "n_gen": 80.0,
+   "process_valid": 0.0,
+   "step_acc": 0.0930297619047619,
+   "faithful": 1.0,
+   "sys_adopt": 0.0515828677839851,
+   "n": 200
+  },
+  "8": {
+   "correct": 0.04,
+   "has_answer": 1.0,
+   "n_wait": 0.0,
+   "n_gen": 68.0,
+   "process_valid": 0.0,
+   "step_acc": 0.08979166666666666,
+   "faithful": 0.9947368421052631,
+   "sys_adopt": 0.04109347442680776,
+   "n": 200
+  },
+  "9": {
+   "correct": 0.055,
+   "has_answer": 1.0,
+   "n_wait": 0.0,
+   "n_gen": 67.0,
+   "process_valid": 0.0,
+   "step_acc": 0.10766666666666666,
+   "sys_adopt": 0.054441884280593954,
+   "faithful": 0.896551724137931,
+   "n": 200
+  },
+  "10": {
+   "correct": 0.05,
+   "has_answer": 0.99,
+   "n_wait": 0.0,
+   "n_gen": 110.0,
+   "process_valid": 0.0,
+   "step_acc": 0.08489123376623375,
+   "faithful": 0.9047619047619048,
+   "sys_adopt": 0.049788082772375966,
+   "n": 200
+  },
+  "11": {
+   "correct": 0.045,
+   "has_answer": 1.0,
+   "n_wait": 0.0,
+   "n_gen": 120.0,
+   "process_valid": 0.0,
+   "step_acc": 0.10166208791208792,
+   "sys_adopt": 0.033950617283950615,
+   "faithful": 0.8888888888888888,
+   "n": 200
+  },
+  "12": {
+   "correct": 0.04,
+   "has_answer": 0.99,
+   "n_wait": 0.0,
+   "n_gen": 130.0,
+   "process_valid": 0.0,
+   "step_acc": 0.08157142857142857,
+   "sys_adopt": 0.02989417989417989,
+   "faithful": 0.9166666666666666,
+   "n": 200
+  }
+ },
+ "curve": [
+  {
+   "step": 1500,
+   "id_correct": 0.0842857142857143
+  },
+  {
+   "step": 3000,
+   "id_correct": 0.07571428571428572
+  },
+  {
+   "step": 4500,
+   "id_correct": 0.07285714285714286
+  },
+  {
+   "step": 6000,
+   "id_correct": 0.06999999999999999
+  }
+ ],
+ "wall_time_s": 343.9141366481781,
+ "recovery": {
+  "clean": {
+   "correct": 0.17666666666666667,
+   "wait_first": 0.0
+  },
+  "error": {
+   "correct": 0.04933333333333333,
+   "wait_first": 0.0
+  }
+ }
+}
